@@ -1,7 +1,7 @@
 # Wishlist 2026: gifts nobody picked
 
 Saved on 21 December 2026, when the wishlist was closed.
-The full original page is kept in `archive/wishlist-2026.html` and in the git tag `wishlist-2026`.
+The full original page is kept in `archive/wishlist-2026.html` (and in commit 12b4f9c).
 
 ## Single gifts (nobody picked these)
 
