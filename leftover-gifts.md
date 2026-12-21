@@ -8,7 +8,6 @@ The full original page is kept in `archive/wishlist-2026.html` (and in commit 12
 | Gift | Price | Link |
 |---|---|---|
 | Don't Be a Tourist in London by Messy Nessy | ~€41 | https://www.amazon.nl/-/en/dp/1916430945 |
-| Massage at Studio Release (Utrecht) | from €69.50 | https://studiorelease.nl/massage/cadeaubon/ |
 | Gym lifting straps | €14.99 | https://www.amazon.nl/dp/B0CQT32FNM |
 | Aluminium laptop stand (Orionstar) | €29.99 | https://www.amazon.nl/dp/B08YDHLK7C |
 
